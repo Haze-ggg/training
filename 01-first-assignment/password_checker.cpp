@@ -1,4 +1,7 @@
-// num: '0''9'  range: add =    size: >=
+// line 23 char not number: '0''9' 
+// line 10 range
+// line 26  variable unuseable 
+// line 27  extra logincal operator
 #include <iostream>
 #include <string>
 
@@ -20,7 +23,7 @@ bool check_password(const std::string& first_name,
     bool digit_ok = contains_between(password, '0', '9');
     bool name_ok = password.find(first_name) == std::string::npos &&
                    password.find(last_name) == std::string::npos;
-    int checked = 0;
+ //   int checked = 0;
     return length_ok && upper_ok && lower_ok && digit_ok && name_ok;
 }
 
